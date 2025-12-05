@@ -1,0 +1,5 @@
+{
+  "name": "CertiGen AI",
+  "description": "A professional certificate generation tool powered by Gemini AI. Design templates, manage recipient lists, and batch generate PDFs instantly.",
+  "requestFramePermissions": []
+}
